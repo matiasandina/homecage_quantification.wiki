@@ -1,4 +1,8 @@
-# Troubleshooting
+## Table of Contents
+
+* [Folders closing on raspberry pi](#folders-closing-on-raspberry-pi)
+* [OpenmvIDE install on raspberry pi 4](#OpenmvIDE-install-on-raspberry-pi-4)
+* [Create a desktop shortcut for openmvIDE](#Create-a-desktop-shortcut-for-openmvIDE)
 
 ## Folders closing on raspberry pi
 
