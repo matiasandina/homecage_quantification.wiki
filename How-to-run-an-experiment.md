@@ -24,7 +24,7 @@ To see feed connect to IP:5000
   ...
 ```
 
-Data will be saved on `homecage_quantification/` folder. See [Video Stream](#video-stream) section for ways to access the stream remotely.
+Data will be saved on `homecage_quantification/` folder. See [Video Stream](https://github.com/matiasandina/homecage_quantification/wiki/Video-Stream) section for ways to access the stream remotely.
 
 You can log out of the and as long as the terminal stays open, movement data will be saved and video will be streamed.
 
