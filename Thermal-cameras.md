@@ -1,3 +1,7 @@
+We will use the openmvIDE to preview the camera and communicate with it.
+
+![](https://raw.githubusercontent.com/matiasandina/homecage_quantification/master/docs_img/openmvide.png)
+
 The thermal camera will be running from an openMV board and a Lepton 3.5 module.
 We can trigger a run with
 
