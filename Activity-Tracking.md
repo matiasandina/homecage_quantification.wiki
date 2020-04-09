@@ -8,6 +8,8 @@ Why?
 
 ## Quality control
 
+TODO: add gif showing the movement quantification in open field 
+
 An open field video is used as example. In this case, movement was calculated in two ways:
 
 * Ground truth: quantification of the mouse movement using background subtraction technique.
