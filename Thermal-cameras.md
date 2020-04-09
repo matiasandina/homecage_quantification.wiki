@@ -17,6 +17,12 @@ To assemble, follow this video:
 
 https://www.youtube.com/watch?v=qDi9bIkz8r4
 
+Some nomenclature might help to clarify this page. There are 3 main parts
+
+* openMV board -> holds SD card and performs computation, receives power through USB connected to Raspberry Pi
+* openMV adaptor for lepton -> connects the lepton sensor and the openmv board
+* Lepton 3.5 sensor -> captures thermal images
+
 ## Install openmvIDE
 
 Follow steps in openmv website
@@ -26,12 +32,16 @@ https://openmv.io/pages/download
 ## Preview
 
 We will use the openmvIDE to preview the camera and communicate with it.
+The script that will be used to preview is `homecage_quantification/thermal_camera/preview_thermal.py`. We open this script on the openmvIDE to explore preview the thermal camera and setup the field of view.
 
 ![](https://raw.githubusercontent.com/matiasandina/homecage_quantification/master/docs_img/openmvide.png)
 
 ## Run experiment
 
-The thermal camera will be running from an openMV board and a Lepton 3.5 module.
+The openmv board will run whatever `main.py` script is on the SD card on the board. `homecage_quantification/thermal_camera/main.py` is the script that we want to copy on that SD card. You can either copy it manually or through the openmvIDE. Unfortunately, we can't observe this script while is running using the openmvIDE (we will use the serial communication to trigger via python).
+
+To effectively start the recording experiment, we use a trigger on python from the raspberry Pi.
+
 We can trigger a run with
 
 ```
