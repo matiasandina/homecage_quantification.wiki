@@ -1,3 +1,11 @@
+This page covers the installation of the software, including the installation of Raspbian as the Operating System of the Raspberry Pis.
+
+## Table of contents
+
+* [Download a raspbian image](Download-a-raspbian-image)
+* [Install Raspbian on Raspberry Pi](#Install-Raspbian-on-Raspberry-Pi)
+* [Install Software](#Install-Software)
+
 ## Download a raspbian image 
 
 Go to the official repository and download a copy of the latest release.
@@ -19,9 +27,9 @@ Go to the menu (top left corner)
 
 Go to the Interfaces tab. Enable all of them.
 
-### Clone repository
+## Install software
 
-Open a terminal and run (CTRL+Shift+V):
+Open a terminal and run:
 
 ```
 git clone https://github.com/matiasandina/homecage_quantification.git
