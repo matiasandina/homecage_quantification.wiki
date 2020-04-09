@@ -6,7 +6,10 @@ It is possible to stream the camera view to a local network, so that each statio
 1. A "central" computer with static IP, henceforth *central computer*. [See static IP config]()
 1. A folder on the central computer with the proper information for each raspberry (MAC address and IP). By default, assign this folder to `~/Raspberry_IP`.
 
-### Visualizing the script
+### Visualizing the feed
+
+The stream will produce images that look like this one.
+![](https://raw.githubusercontent.com/matiasandina/homecage_quantification/master/docs_img/stream_example.png)
 
 Because the stream is going through the local network, any device with 1) IP address, 2) Port, and 3) Username/Password will be able to see the stream of any camera.
 
