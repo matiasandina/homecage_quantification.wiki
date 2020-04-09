@@ -54,7 +54,7 @@ Terminal=false
 Categories=Utility
 StartupNotify=true
 ```
-Press <kb>Ctrl</kb><kb>O</kb> and press <kb>Enter</kb> to write the file to `openmvide.desktop`. <kb>Ctrl</kb><kb>X</kb> to exit nano.
+Press <kbd>Ctrl+O</kbd> and press <kbd>Enter</kbd> to write the file to `openmvide.desktop`. <kbd>Ctrl+X</kbd> to exit nano.
 
 To get the icon to show up, download from here and save it using:
 
