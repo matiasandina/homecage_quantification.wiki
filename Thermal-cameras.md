@@ -7,8 +7,21 @@
 * [Gather data](#Gather-data)
 
 ## Assemble
+This project uses the following:
+
+* [openMV cam H7](https://openmv.io/collections/cams/products/openmv-cam-h7)
+* [openMV lepton module](https://openmv.io/collections/products/products/flir-lepton-adapter-module)
+* [FLIR lepton 3.5](https://store.groupgets.com/products/flir-lepton-3-5)
+
+To assemble, follow this video:
+
+https://www.youtube.com/watch?v=qDi9bIkz8r4
 
 ## Install openmvIDE
+
+Follow steps in openmv website
+
+https://openmv.io/pages/download
 
 ## Preview
 
