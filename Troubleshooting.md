@@ -3,6 +3,7 @@
 * [Folders closing on raspberry pi](#folders-closing-on-raspberry-pi)
 * [OpenmvIDE install on raspberry pi 4](#OpenmvIDE-install-on-raspberry-pi-4)
 * [Create a desktop shortcut for openmvIDE](#Create-a-desktop-shortcut-for-openmvIDE)
+* [Create a desktop icon for the app in Ubuntu](#Create-a-desktop-icon-for-the-app-in-Ubuntu)
 * [VNC black screen](#VNC-black-screen)
 
 ## Folders closing on raspberry pi
@@ -63,6 +64,27 @@ curl https://cdn.shopify.com/s/files/1/0803/9211/products/brand_logo_grande.jpg?
 This should create a desktop icon for openmvIDE.
 
 TODO:add picture here
+
+
+## Create a desktop icon for the app in Ubuntu
+
+The process is very similar to what's described [for openmvIDE](#Create-a-desktop-shortcut-for-openmvIDE). There are minor differences. Here's the `HomecageApp.desktop` file:
+
+```
+[Desktop Entry]
+Type=Application
+Comment=HomecageApp
+Name=HomecageApp
+Exec=/usr/bin/Rscript -e "shiny::runApp('~/raspberry_IP/app.R', launch.browser=TRUE)"
+Icon=/home/choilab/homecage_quantification/docs_img/rpi_logo.jpg
+Terminal=false
+Categories=Utility
+StartupNotify=true
+```
+
+A crucial step after saving this file is allowing it to launch. Here's an example with the thunderbird app
+
+![](http://ubuntuhandbook.org/wp-content/uploads/2019/10/mark-allowlaunching-600x372.jpg)
 
 ## VNC black screen
 
