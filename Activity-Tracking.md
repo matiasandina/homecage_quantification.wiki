@@ -11,7 +11,7 @@ We gain access to the raspberries through the local network (either ssh or VNC).
 
 Our aim is to setup the raspberries in a way that allows us to always know the mac address and IP of each Raspberry Pi. Every Raspberry Pi is scheduled to send this information to the central computer. We can use that information to visualize the experiment and perform  (see [Video Stream](#video-stream)). 
 
-![](docs_img/raspi_IP.png)
+![](https://raw.githubusercontent.com/matiasandina/homecage_quantification/master/docs_img/raspi_IP.png)
 
 The proper way to setup this is detailed on [README.md](https://github.com/matiasandina/homecage_quantification/blob/master/README.md) for this repository. If you followed these steps, your configuration should be good to go.
 
