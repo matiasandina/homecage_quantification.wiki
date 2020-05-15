@@ -4,11 +4,11 @@ If using FED3 devices to quantify food intake, you can also find a data analysis
 
 ## Main aspects of Homecage quantification
 
-1. Acquire video 
-	* Stream to a local network to be visualized by other computers in the network (via IP).
-	* Record video to local file. 
 1. Perform optical flow quantification on video.
 1. Record mouse temperature using FLIR lepton 3.5 and openMV.
+1. Acquire video 
+	* Stream to a local network to be visualized by other computers in the network (via IP).
+	* Record video to local file.
 
 ### More modules 
 
