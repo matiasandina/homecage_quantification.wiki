@@ -1,6 +1,6 @@
 It is possible to run the whole experiment using GUIs.
 
-If you are running thermal, first go to OpenMVIDE to preview the thermal camera.
+If you are running thermal, first go to OpenMVIDE to [preview the thermal camera](https://github.com/matiasandina/homecage_quantification/wiki/Thermal-cameras#Preview).
 
 Open the flowGUI.
 
