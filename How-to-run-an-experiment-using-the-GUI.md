@@ -1,0 +1,22 @@
+It is possible to run the whole experiment using GUIs.
+
+If you are running thermal, first go to OpenMVIDE to preview the thermal camera.
+
+Open the flowGUI.
+
+TODO: Add images here
+
+This GUI will allow you to:
+
+1. Trigger the start of thermal recording (if using the module)
+1. Preview the color camera
+1. Enter (and save) experimental data in a tabular format
+1. Trigger the start of the streaming + optic flow activity quantification
+
+Although the order of steps is somewhat logical, it's important that these steps are followed in order, to avoid running into problems.
+
+
+## Stop
+
+For now, to stop the experiment click on the terminal that opens with the GUI and do <kbd>Ctrl+C</kbd>.
+You can also exit the GUI. 
