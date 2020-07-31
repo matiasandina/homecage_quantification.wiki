@@ -44,8 +44,13 @@ FED3 devices ship with a real time clock that needs to be set to a proper time.
 To flash/upload sketches, put the Adalogger it into "bootloader" by doing a "double-clicking" on the little reset button on the board. When it is ready to accept code, the red LED on the Adalogger should "breathe" like this:
 https://www.youtube.com/watch?v=-Ce02eltnIw
 
-I tried to upload sketches in my Ubuntu machine but failed (even though the ports showed the feather m0 board, uploading code yielded "device not found"). I suspect that it has to do with root permissions but I didn't want to struggle for too long with it to find out.
+In Ubuntu machine, try running Arduino IDE as sudo, so that there's no problem with permissions:
 
+```
+sudo arduino
+```
+
+In general, most info out there is for Windows machines, but watch out, you might need other drivers depending on Windows 7 or Windows 10!
 Luckily I had a Windows machine available, so I:
 
 > Installed fresh arduino IDE 1.8
