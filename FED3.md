@@ -6,15 +6,15 @@ FED3 are devices were created by Lex Kravitz. If you want to buid one from scrat
 
 Luckily, you can get the electronics from Open Ephys Production site. Link [here](https://open-ephys.org/fed3).
 
-For now, you have to 3D print yourself. Printer quality is important for mechanical devices, it takes around one day to print one. 
-
-> As of March 2020, Open Ephys is working on finding a 3D printing partner. To be updated.
+You can 3D print or order the prints. Check information [here](https://github.com/KravitzLabDevices/FED3/wiki/3D-printing-FED3)
 
 ### FED3 Setup
 
 On the heart of the FED3 devices, there's an Adafruit M0 board. This means you will be using the Arduino IDE for managing code and communicating with the device. Carefully follow the instructions on the hackaday page (link below).
 
 You can find all the relevant information [here](https://hackaday.io/project/106885/instructions)
+
+You can also find a [Quick Guide](https://github.com/KravitzLabDevices/FED3/blob/master/doc/FED3%20quickstart%20instructions.pdf)
 
 ### FED3 Usage
 
@@ -59,6 +59,8 @@ Uploaded the sketches with no problem. Clock updated, FED3 back to work. Your cl
 ### FED3: read more
 
 Your questions will be probably answered if you visit these sites or contact these people. 
+
+* [FED3 GitHub Wiki page](https://github.com/KravitzLabDevices/FED3/wiki)
 
 * Request access to the FED3 google groups. Group link [here](https://groups.google.com/forum/#!forum/fedforum)
 
