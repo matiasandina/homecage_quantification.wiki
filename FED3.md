@@ -14,7 +14,8 @@ On the heart of the FED3 devices, there's an Adafruit M0 board. This means you w
 
 You can find all the relevant information [here](https://hackaday.io/project/106885/instructions)
 
-You can also find a [Quick Guide](https://github.com/KravitzLabDevices/FED3/blob/master/doc/FED3%20quickstart%20instructions.pdf)
+You can also find a [Quick Guide](https://github.com/KravitzLabDevices/FED3/blob/master/doc/FED3%20quickstart%20instructions.pdf) and the code with explanation in [GitHub](https://github.com/KravitzLabDevices/FED3/tree/master/ArduinoCode).
+
 
 ### FED3 Usage
 
