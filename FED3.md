@@ -50,7 +50,9 @@ In Ubuntu machine, try running Arduino IDE as sudo, so that there's no problem w
 sudo arduino
 ```
 
-In general, most info out there is for Windows machines, but watch out, you might need other drivers depending on Windows 7 or Windows 10!
+> *NOTE*: This means you cannot just double-click on .ino files, you have to always open them from an instance of the IDE that has been opened as sudo!
+
+If you are using a Windows machine, some things might be easier. In general, most info out there is for Windows machines, but watch out, you might need other drivers depending on Windows 7 or Windows 10!
 Luckily I had a Windows machine available, so I:
 
 > Installed fresh arduino IDE 1.8
