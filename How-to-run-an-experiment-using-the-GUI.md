@@ -2,9 +2,9 @@ It is possible to run the whole experiment using GUIs.
 
 If you are running thermal, first go to OpenMVIDE to [preview the thermal camera](https://github.com/matiasandina/homecage_quantification/wiki/Thermal-cameras#Preview).
 
-Open the flowGUI.
+Open the flowGUI (desktop icon provided on the `desktop_entries` folder).
 
-TODO: Add images here
+![](https://raw.githubusercontent.com/matiasandina/homecage_quantification/master/docs_img/flowGUI.png)
 
 This GUI will allow you to:
 
