@@ -17,10 +17,11 @@ There are several ways you can find this information.
 
 ### Recommended way: use the app!
 
-TODO: add the app here
+See [How to run an experiment using the GUI](https://github.com/matiasandina/homecage_quantification/wiki/How-to-run-an-experiment-using-the-GUI)
+
 
 ### Possible but not recommended
 
-Each Raspberry Pi will send its information to `~/Raspberry_IP/mac_address`. Go folder by folder looking for the `.txt` file with mac and IP information. Use the IP information and port to log into the stream. 
+Each Raspberry Pi will send its information to `~/Raspberry_IP/mac_address`. Go folder by folder looking for the `.txt` file with mac and IP information. Use the IP information and port to log into the stream using a web browser. 
 
 
