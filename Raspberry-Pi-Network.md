@@ -6,8 +6,6 @@ Our aim is to setup the raspberries in a way that allows us to always know the m
 
 To setup the rasbperries, follow the information on [setup](https://github.com/matiasandina/homecage_quantification/wiki/Setup). 
 
-> *IMPORTANT:* This app must run from the folder that receives info from the units (e.g., `/home/choilab/raspberry_IP/`).
-
 After setup, every Raspberry Pi is scheduled to send mac and IP information to the central computer. We can use that information to visualize the experiment and control stations. 
 
 ![](https://raw.githubusercontent.com/matiasandina/homecage_quantification/master/docs_img/raspi_IP.png)
@@ -17,6 +15,8 @@ After setup, every Raspberry Pi is scheduled to send mac and IP information to t
 A convenient way to view, control, and pool data from the network is using the app.
 
 You can find the code for this Shiny app [on this repository](https://github.com/matiasandina/homecage_quantification/blob/master/rpi_network_app/app.R).
+
+> **IMPORTANT:** This app must run from the folder that receives info from the units (e.g., `/home/choilab/raspberry_IP/`).
 
 The app will allow you to:
 
