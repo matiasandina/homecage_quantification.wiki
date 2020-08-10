@@ -18,7 +18,7 @@ The general idea is to copy these files into the `Desktop` folder in each Raspbe
 cp /home/pi/homecage_quantification/desktop_entries/flowGUI.desktop  /home/pi/Desktop/flowGUI.desktop
 ```
 
-## Dialogue asking to execute
+## Dialog asking to execute
 When you put entries into Desktop and try to open the files, you will receive a notification asking whether you want to actually open it or execute it on terminal. This is the behavior by default in Raspbian. We always want to execute so we can go and change that in the preferences. To do so:
 
 ```
