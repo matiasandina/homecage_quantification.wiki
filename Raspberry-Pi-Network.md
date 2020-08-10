@@ -14,7 +14,7 @@ After setup, every Raspberry Pi is scheduled to send mac and IP information to t
 
 A convenient way to view, control, and pool data from the network is using the app.
 
-You can find the code for this Shiny app [on this repository](https://github.com/matiasandina/homecage_quantification/blob/master/rpi_network_app/app.R).
+You can find the code for this Shiny app [on this repository](https://github.com/matiasandina/homecage_quantification/blob/master/rpi_network_app/app.R). You can run it from Rstudio or from a browser directly (use [this desktop entry](https://github.com/matiasandina/homecage_quantification/blob/master/desktop_entries/HomecageApp.desktop) for a quick double-click into the app shortcut!).
 
 > **IMPORTANT:** This app must run from the folder that receives info from the units (e.g., `/home/choilab/raspberry_IP/`).
 
