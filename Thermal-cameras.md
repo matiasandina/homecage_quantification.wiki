@@ -5,6 +5,7 @@
 * [Run experiment](#Run-experiment)
 * [Stop experiment](#Stop-experiment)
 * [Gather data](#Gather-data)
+* [Troubleshooting](#Troubleshooting)
 
 ## Assembly
 This project uses the following:
@@ -60,3 +61,10 @@ To stop the recording, connect to the camera using the openmvIDE and do a reset.
 ## Gather data
 
 To pull the data, use the Shiny app.
+
+## Troubleshooting
+
+The openMV board can show signs of what's wrong with it using the LED.
+
+![](https://raw.githubusercontent.com/matiasandina/homecage_quantification/master/docs_img/openmv_message.png)
+
