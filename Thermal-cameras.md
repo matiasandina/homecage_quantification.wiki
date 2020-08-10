@@ -1,12 +1,12 @@
 ## Table of Contents
-* [Assemble](#Assemble)
+* [Assembly](#Assembly)
 * [Install openmvIDE](#Install-openmvIDE)
 * [Preview](#Preview)
 * [Run experiment](#Run-experiment)
 * [Stop experiment](#Stop-experiment)
 * [Gather data](#Gather-data)
 
-## Assemble
+## Assembly
 This project uses the following:
 
 * [openMV cam H7](https://openmv.io/collections/cams/products/openmv-cam-h7)
