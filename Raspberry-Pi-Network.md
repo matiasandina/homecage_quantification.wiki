@@ -21,6 +21,8 @@ The app will allow you to
 1. See the information for the raspberry network
 1. Remotely control each unit
 1. Visualize whether each unit is online and access their stream
-1. Pool movement and thermal data for a particular date
+1. Print the RPi network info into `.csv` or `.pdf` formats
+1. Pool movement data into a specified folder for a particular date
+1. Pool thermal data for a particular date. Data will go into the designated folder in `send_thermal_data.py` (e.g., `/home/choilab/raspberry_IP/`).
 
 ![](https://raw.githubusercontent.com/matiasandina/homecage_quantification/master/docs_img/RPi_app_02.png)
