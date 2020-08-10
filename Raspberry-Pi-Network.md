@@ -14,4 +14,13 @@ After setup, every Raspberry Pi is scheduled to send mac and IP information to t
 
 A convenient way to view, control, and pool data from the network is using the app.
 
-TODO: add app picture & function here
+![](https://raw.githubusercontent.com/matiasandina/homecage_quantification/master/docs_img/RPi_app_01.png)
+
+The app will allow you to 
+
+1. See the information for the raspberry network
+1. Remotely control each unit
+1. Visualize whether each unit is online and access their stream
+1. Pool movement and thermal data for a particular date
+
+![](https://raw.githubusercontent.com/matiasandina/homecage_quantification/master/docs_img/RPi_app_02.png)
