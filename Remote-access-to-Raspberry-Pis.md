@@ -1,6 +1,6 @@
 ## The app
 
-The app integrates VNC control inside the browser. It's an easy and simple way to control the raspberries. See next section.
+The [Raspberry Pi Network app](https://github.com/matiasandina/homecage_quantification/wiki/Raspberry-Pi-Network) integrates VNC control inside the browser. It's an easy and simple way to control the raspberries. For deeper understanding of what's under the hood, see next sections.
 
 ## Remote control using VNC
 
