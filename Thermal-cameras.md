@@ -47,7 +47,9 @@ We can trigger a run with
 ```
 python3 start_thermal.py
 ```
-The LED on the openMV board should go from blue to green and then start capturing images. Your data will be saved on the local SD card of the openMV board.
+This script is called from `flowGUI.py` to start the thermal camera.
+
+The LED on the openMV board should go from blue to green and then start capturing images. Your data will be saved on the local SD card of the openMV board. A red pulse every 30 seconds will indicate that the camera is acquiring data.
 
 ## Stop experiment
 
