@@ -4,7 +4,9 @@ We gain access to the raspberries through the local network (using either SSH or
 
 Our aim is to setup the raspberries in a way that allows us to always know the mac address and IP of each Raspberry Pi. 
 
-To setup the rasbperries, follow the information on [setup](https://github.com/matiasandina/homecage_quantification/wiki/Setup).
+To setup the rasbperries, follow the information on [setup](https://github.com/matiasandina/homecage_quantification/wiki/Setup). 
+
+> *IMPORTANT:* This app must run from the folder that receives info from the units (e.g., `/home/choilab/raspberry_IP/`).
 
 After setup, every Raspberry Pi is scheduled to send mac and IP information to the central computer. We can use that information to visualize the experiment and control stations. 
 
