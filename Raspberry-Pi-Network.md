@@ -18,6 +18,21 @@ You can find the code for this Shiny app [on this repository](https://github.com
 
 > **IMPORTANT:** This app must run from the folder that receives info from the units (e.g., `/home/choilab/raspberry_IP/`).
 
+
+### Requirements
+
+As of August 2020, these are the packages this app needs to run. Before trying it out, install the needed dependencies into R:
+
+```
+library(shiny)
+# we need dplyr 0.8.99.9 version or older..
+library(tidyverse)
+library(DT)
+library(shinyFiles)
+```
+
+### What it does
+
 The app will allow you to:
 
 1. See the information for the raspberry network
