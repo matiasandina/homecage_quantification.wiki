@@ -14,6 +14,8 @@ After setup, every Raspberry Pi is scheduled to send mac and IP information to t
 
 A convenient way to view, control, and pool data from the network is using the app.
 
+You can find the code for this Shiny app [on this repository](https://github.com/matiasandina/homecage_quantification/blob/master/rpi_network_app/app.R).
+
 The app will allow you to:
 
 1. See the information for the raspberry network
