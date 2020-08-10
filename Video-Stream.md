@@ -17,7 +17,7 @@ There are several ways you can find this information.
 
 ### Recommended way: use the app!
 
-See [How to run an experiment using the GUI](https://github.com/matiasandina/homecage_quantification/wiki/How-to-run-an-experiment-using-the-GUI)
+See [Raspberry-Pi-Network App](https://github.com/matiasandina/homecage_quantification/wiki/Raspberry-Pi-Network#the-app)
 
 
 ### Possible but not recommended
