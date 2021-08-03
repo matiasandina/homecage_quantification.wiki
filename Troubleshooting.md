@@ -1,10 +1,21 @@
 ## Table of Contents
 
+* [Error 6 on ssh](#error-6-on-ssh)
 * [Folders closing on raspberry pi](#folders-closing-on-raspberry-pi)
 * [OpenmvIDE install on raspberry pi 4](#OpenmvIDE-install-on-raspberry-pi-4)
 * [Create a desktop shortcut for openmvIDE](#Create-a-desktop-shortcut-for-openmvIDE)
 * [Create a desktop icon for the app in Ubuntu](#Create-a-desktop-icon-for-the-app-in-Ubuntu)
 * [VNC black screen](#VNC-black-screen)
+
+## Error 6 on ssh
+
+If you find "Error: 6" on the Rapsberry Pi network app, it's likely due to the connection between the central computer and one of the raspberry pis being modified by changes in IP (the new IP of the raspberry Pi is not trusted by the central computer). This will prevent data transmission (you will have missing data when you try to retrieve it from the Raspberry Pis). The way to solve it, is to ssh manually into the Pi.
+
+```
+ssh pi@new_ip_address
+# accept the new address trustworthy and close terminal
+```
+
 
 ## Folders closing on raspberry pi
 
